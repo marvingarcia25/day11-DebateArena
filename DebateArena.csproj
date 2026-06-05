@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>day11-debatearena</UserSecretsId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="DebateArena.Tests\**" />
+    <Content Remove="DebateArena.Tests\**" />
+    <None Remove="DebateArena.Tests\**" />
+    <EmbeddedResource Remove="DebateArena.Tests\**" />
+  </ItemGroup>
+</Project>
